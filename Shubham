@@ -1,0 +1,73 @@
+Create a unique, emotional and premium interactive Birthday Surprise Website using only HTML, CSS and JavaScript.
+The website should feel like a personal digital birthday experience, not a normal birthday greeting page.
+Create a unique, emotional and premium interactive Birthday Surprise Website using only HTML, CSS and JavaScript.
+
+The website should feel like a personal digital birthday experience, not a normal birthday greeting page.
+
+Concept
+
+Build the experience like a short interactive story:
+
+1. A beautiful animated opening screen saying “I made something special for you…”
+2. A “Start the Surprise” button.
+3. On clicking it, reveal the birthday message with smooth animations.
+4. Show the person's name in a stylish animated typography effect.
+5. Add a beautiful photo/memory section where images can be easily replaced.
+6. Add an interactive “Open Your Gift” section with a virtual gift box. When clicked, the box opens with confetti and reveals a special message.
+7. Add a memory timeline with multiple moments/messages.
+8. Add a hidden surprise section that appears after the user completes an interaction.
+9. End with a beautiful full-screen message such as:
+   “Some people make ordinary days feel extraordinary. Happy Birthday ❤️”
+
+Design
+
+- Premium modern UI
+- Romantic/elegant aesthetic
+- Smooth scrolling
+- Glassmorphism effects
+- Soft gradients
+- Beautiful typography
+- Floating particles/hearts
+- Subtle background animations
+- Smooth transitions and micro-interactions
+- Fully responsive on mobile, tablet and desktop
+- No external paid libraries
+- Keep the design lightweight and fast
+
+Special Effects
+
+Include:
+
+- Typewriter animation
+- Fade/slide reveal animations
+- Confetti explosion
+- Floating hearts/particles
+- Interactive gift box
+- Image hover effects
+- Scroll-triggered animations
+- Optional background music button with play/pause control
+
+Important
+
+Make the code clean, well structured and beginner-friendly.
+
+Create:
+
+- "index.html"
+- "style.css"
+- "script.js"
+- "assets/" folder for photos/music
+
+Keep all personal information easy to edit from one clearly marked section in the JavaScript/HTML.
+
+Use placeholder values:
+
+- "[BIRTHDAY_NAME]"
+- "[PERSONAL_MESSAGE]"
+- "[PHOTO_1]"
+- "[PHOTO_2]"
+- "[PHOTO_3]"
+
+The final result should look like a professionally designed personalized birthday surprise website that I can host for free on GitHub Pages and share through a single link.
+
+Do not make it look like a generic template. Make the experience feel creative, emotional, surprising and memorable.
